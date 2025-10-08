@@ -1,0 +1,2 @@
+- [x] Update train_model.py to save model in .keras format
+- [x] Update predict.py to load model from .keras file
